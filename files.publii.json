@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "db8ad75e9c2235cfb04a2bb51641bc28"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "4e856d4975242f91299560eed2ea8234"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "aa5b1600aab2d3dbdfedd430e4affae5"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "fc4369b1e2eb05795a076473ece7b1cd"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "a74e120fbc8aa4786ae3ccb59129db5c"
+    },
+    {
+        "path": "learn-quran-recitation-a-spiritual-journey-towards-perfecting-your-tilawah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-a-spiritual-journey-towards-perfecting-your-tilawah/index.html",
+        "type": "file",
+        "md5": "b80e0e93824c48117451ef090a3fb49d"
+    },
+    {
+        "path": "learn-quran-recitation-master-the-art-of-beautiful-tilawah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-master-the-art-of-beautiful-tilawah/index.html",
+        "type": "file",
+        "md5": "82e5523e16cda5ed6655b53c5f3fca89"
+    },
+    {
+        "path": "learn-quran-recitation-master-the-art-of-reading-the-holy-quran",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-master-the-art-of-reading-the-holy-quran/index.html",
+        "type": "file",
+        "md5": "cb1b05c217e7f3f86a2af2e1185a9aad"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/Facts-4.jpg.webp",
+        "type": "file",
+        "md5": "289aed00526a14edf2f786593c35c1b1"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-2xl.webp",
+        "type": "file",
+        "md5": "e39b49f2018e3528f6145fb6995b20b7"
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-lg.webp",
+        "type": "file",
+        "md5": "e39b49f2018e3528f6145fb6995b20b7"
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-md.webp",
+        "type": "file",
+        "md5": "e39b49f2018e3528f6145fb6995b20b7"
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-sm.webp",
+        "type": "file",
+        "md5": "e39b49f2018e3528f6145fb6995b20b7"
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-xl.webp",
+        "type": "file",
+        "md5": "e39b49f2018e3528f6145fb6995b20b7"
+    },
+    {
+        "path": "/media/website/responsive/Facts-4.jpg-xs.webp",
+        "type": "file",
+        "md5": "b93eaa58c3c3e5321eece649972fb4a5"
+    },
+    {
+        "path": "online-quran-recitation-a-modern-way-to-embrace-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-recitation-a-modern-way-to-embrace-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "f9c0f0cacf0a476124f63ab24197ec9d"
+    },
+    {
+        "path": "online-quran-recitation-connecting-hearts-with-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-recitation-connecting-hearts-with-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "4d4aa6a40582292be2c2fbdd3583658c"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "3324d6852af7b781f776324fef3525fb"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "94e8b4042cfdff4757cbd0c2bc251e30"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "c9e21a8d4893d590e9e9ee567b15bb9b"
+    }
+]
